@@ -1,5 +1,5 @@
 <svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Van Hieu Nguyen — IT Student</title>
+  <title id="title">Van Hieu Nguyen — Software &amp; AI Engineer</title>
   <desc id="desc">A restrained, dark technical header for a software engineering portfolio.</desc>
   <rect width="1200" height="320" fill="#0B1220"/>
   <rect x="1" y="1" width="1198" height="318" stroke="#243047" stroke-width="2"/>
@@ -24,7 +24,7 @@
     <circle cx="1155" cy="25" r="3" fill="#2DD4BF">
       <animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="934" y="293" fill="#6F819B" font-family="monospace" font-size="12" letter-spacing="1.5">LEARN · BUILD · ITERATE</text>
+    <text x="934" y="293" fill="#6F819B" font-family="monospace" font-size="12" letter-spacing="1.5">LEARN • BUILD • ITERATE</text>
     <circle cx="738" cy="250" r="5" fill="#2DD4BF"/>
     <circle cx="738" cy="250" r="12" stroke="#2DD4BF" stroke-width="1.5" fill="none" opacity="0">
       <animate attributeName="r" values="7;20;7" dur="2.8s" repeatCount="indefinite"/>
@@ -51,9 +51,9 @@
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" begin=".2s" dur=".5s" fill="freeze"/>
-    <text x="74" y="86" fill="#94A3B8" font-family="monospace" font-size="16" letter-spacing="3">VAN HIEU NGUYEN / LUNA HIEU</text>
-    <text x="70" y="156" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="47" font-weight="700">IT Student · AI &amp; Software Engineering</text>
-    <text x="74" y="204" fill="#B8C4D8" font-family="Arial, sans-serif" font-size="22">Building practical systems with thoughtful engineering.</text>
+    <text x="74" y="86" fill="#94A3B8" font-family="monospace" font-size="16" letter-spacing="3">VAN HIEU NGUYEN // LUNAHIEU</text>
+    <text x="70" y="156" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="47" font-weight="700">Software &amp; AI Engineer</text>
+    <text x="74" y="204" fill="#B8C4D8" font-family="Arial, sans-serif" font-size="18">Designing deterministic systems where software architecture meets applied AI.</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" begin=".45s" dur=".45s" fill="freeze"/>
@@ -61,8 +61,8 @@
     <circle cx="94" cy="265" r="4" fill="#2DD4BF">
       <animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="110" y="270" fill="#C8D7EA" font-family="monospace" font-size="14">$ path  →  AI &amp; SOFTWARE ENGINEERING · BACKEND DEVELOPMENT</text>
-    <rect x="605" y="257" width="7" height="16" fill="#7DD3FC">
+    <text x="110" y="270" fill="#C8D7EA" font-family="monospace" font-size="12">$ focus --domains "Software Engineering, Applied AI, Geospatial Systems"</text>
+    <rect x="642" y="257" width="7" height="16" fill="#7DD3FC">
       <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
     </rect>
   </g>
